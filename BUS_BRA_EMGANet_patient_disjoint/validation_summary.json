@@ -1,0 +1,149 @@
+{
+  "seed": 123,
+  "algorithm": "SHA256 UTF-8 123:<Case> sorted ascending; largest remainder 70/15/15 per max-BIRADS stratum; ties train,val,test",
+  "stratum_allocations_train_val_test": {
+    "2": [
+      213,
+      46,
+      45
+    ],
+    "3": [
+      195,
+      42,
+      42
+    ],
+    "4": [
+      274,
+      59,
+      59
+    ],
+    "5": [
+      62,
+      14,
+      13
+    ]
+  },
+  "total_images": 1875,
+  "total_cases": 1064,
+  "split_summary": {
+    "train": {
+      "images": 1312,
+      "cases": 744,
+      "BIRADS_images": {
+        "4": 486,
+        "5": 110,
+        "3": 328,
+        "2": 388
+      },
+      "pathology_images": {
+        "malignant": 433,
+        "benign": 879
+      },
+      "BIRADS_case_strata": {
+        "4": 274,
+        "5": 62,
+        "3": 195,
+        "2": 213
+      }
+    },
+    "val": {
+      "images": 286,
+      "cases": 161,
+      "BIRADS_images": {
+        "4": 107,
+        "2": 88,
+        "3": 67,
+        "5": 24
+      },
+      "pathology_images": {
+        "benign": 198,
+        "malignant": 88
+      },
+      "BIRADS_case_strata": {
+        "4": 59,
+        "2": 46,
+        "3": 42,
+        "5": 14
+      }
+    },
+    "test": {
+      "images": 277,
+      "cases": 159,
+      "BIRADS_images": {
+        "4": 100,
+        "3": 68,
+        "2": 86,
+        "5": 23
+      },
+      "pathology_images": {
+        "malignant": 86,
+        "benign": 191
+      },
+      "BIRADS_case_strata": {
+        "4": 59,
+        "3": 42,
+        "2": 45,
+        "5": 13
+      }
+    }
+  },
+  "mixed_birads_cases": [
+    "856"
+  ],
+  "dimension_metadata_mismatches": [
+    {
+      "ID": "bus_0856-l",
+      "csv_size": [
+        387,
+        405
+      ],
+      "actual_size": [
+        387,
+        353
+      ]
+    },
+    {
+      "ID": "bus_0857-r",
+      "csv_size": [
+        384,
+        409
+      ],
+      "actual_size": [
+        384,
+        393
+      ]
+    },
+    {
+      "ID": "bus_0912-l",
+      "csv_size": [
+        360,
+        354
+      ],
+      "actual_size": [
+        360,
+        352
+      ]
+    },
+    {
+      "ID": "bus_0990-l",
+      "csv_size": [
+        540,
+        354
+      ],
+      "actual_size": [
+        540,
+        352
+      ]
+    }
+  ],
+  "cross_split_duplicate_native_grayscale_images": 0,
+  "python_version": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+  "pillow_version": "12.1.1",
+  "validation": {
+    "patient_overlap": 0,
+    "all_pairs_present": true,
+    "all_prepared_sizes_256": true,
+    "all_masks_binary_nonempty": true,
+    "source_images_masks_hash_unchanged": true
+  }
+}

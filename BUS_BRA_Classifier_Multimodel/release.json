@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-30",
+  "architectures": [
+    "resnet18",
+    "resnet50"
+  ],
+  "source_sha256": "8d54d9315fc2dd37e63d28734574b8787c7cfb36a6e24e2fe153f51b04bf4695",
+  "files": {
+    "LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "README.md": "161304011e835087245b4202cd5f38bf7b452dbdc12131dd5ef91f6d2b6c27e4",
+    "common.py": "47c85ee8ae745ea5dc84efcdc6d8fdba1366743a425eb16997bbe4dc7e35703c",
+    "dataset.py": "631436d30f97b9f0135d967c7eef8d85d7bbab435f07908866e664f11501db4f",
+    "infer_image.py": "be08c6cf74d37594679c8693599b8ccf82e9a5152fd68072f7fa05bcac4cd4eb",
+    "infer_roi.py": "27af42970bf25ddebbffe113ce551f2fa1fafab85fd71e6752e6d5c068821d08",
+    "requirements-colab.txt": "f8792b4c9764771fb3971484424837f57b9d2f533063820d1d03f001ad500ac2",
+    "train_image.py": "94ead4b1b936583cedd9c108fb5883b43fd1d283c05919f0e7e830d0ac1406b0",
+    "train_roi.py": "c910f945044414deff73f11122496dbd45c23c0c9930eff5e4746fedef1800c8",
+    "transforms.py": "6e9625b37bfd4fba2de28f52a0ed0ff2b6b2e23aa0dd8e2ddff059f6f5bca388",
+    "verify_preprocessing.py": "027bfae4a080825e5c92c9e35fe5cfc31129f121b6d27765a57f19a6359a1813"
+  }
+}

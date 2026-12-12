@@ -1,0 +1,16 @@
+{
+  "fraction_of_training_images": 0.25,
+  "images": 328,
+  "cases": 179,
+  "seed": 123,
+  "manifest_sha256": "f980fa0a8db0e648c77e7938220df553333e0293f55e65500be6f55b1ad20754",
+  "demo_csv_sha256": "ca1dc522ed3dfa3e1d1855dcd623f28e6dcdb773938b30322c2b596aced08397",
+  "algorithm": "largest remainder image quotas per case BI-RADS; SHA256 demo:<seed>:<Case>; whole-case subset sum",
+  "strata_images": {
+    "2": 97,
+    "3": 82,
+    "4": 121,
+    "5": 28
+  },
+  "test_used_for_training_or_selection": false
+}
