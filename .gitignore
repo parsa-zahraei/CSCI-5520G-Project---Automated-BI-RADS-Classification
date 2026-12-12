@@ -1,0 +1,51 @@
+# Python-generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Local environments and credentials
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.aws/
+.codex/
+credentials.json
+token.json
+
+# Notebook and editor/OS state
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+*~
+
+# Model weights, training logs and downloadable archives
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.log
+runs/
+wandb/
+
+# Dataset pixels: retain manifests, split CSVs, provenance and README files
+/BUS_BRA_Classifier/train/
+/BUS_BRA_Classifier/val/
+/BUS_BRA_Classifier/test/
+/BUS_BRA_EMGANet_patient_disjoint/train/
+/BUS_BRA_EMGANet_patient_disjoint/val/
+/BUS_BRA_EMGANet_patient_disjoint/test/
+/BUSBRA/Images/
+/BUSBRA/Masks/
+
+# Local analysis output folders (source scripts remain tracked)
+/final_analysis_outputs/
