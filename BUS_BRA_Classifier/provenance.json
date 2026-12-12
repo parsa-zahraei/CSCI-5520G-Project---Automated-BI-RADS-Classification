@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "original_manifest_sha256": "f980fa0a8db0e648c77e7938220df553333e0293f55e65500be6f55b1ad20754",
+  "manifest_sha256": "7bf425e200983a4323675fd51f47112bca1f29651b3cd54609719f7629051366",
+  "class_map": {
+    "2": 0,
+    "3": 1,
+    "4": 2,
+    "5": 3
+  },
+  "profile": "busbra_matlab_order_v1_bicubic_logical_approx",
+  "source_files_byte_identical": true,
+  "new_patient_split": false
+}

@@ -1,0 +1,19 @@
+# Candidate Colab supplement, not a tested lock. Keep Colab torch/torchvision.
+# The notebook checks imports and records pip freeze before any GPU work.
+timm>=1.0.22,<1.1
+einops>=0.8,<0.9
+dropblock==0.3.0
+thop==0.1.1.post2209072238
+pytorch-wavelets==1.3.0
+PyWavelets>=1.6,<2
+numpy>=1.26,<3
+pandas>=2.2,<3
+Pillow>=10,<13
+opencv-python-headless>=4.8,<5
+matplotlib>=3.8,<4
+seaborn>=0.13,<0.14
+tqdm>=4.66,<5
+scipy>=1.11,<2
+
+# Colab IPython may lack Jedi; this resolved the prior session pip-check error.
+jedi==0.19.2
